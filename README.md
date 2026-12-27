@@ -39,5 +39,6 @@
 ### Clone the Repository
 
 ```bash
-git clone [https://github.com/Avinash-kanade/JAVA-CODES.git](https://github.com/Avinash-kanade/JAVA-CODES.git)
+git clone https://github.com/Avinash-kanade/JAVA-CODES.git
 cd JAVA-CODES
+```
